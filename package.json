@@ -69,13 +69,13 @@
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "moment-timezone": "^0.6.6",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "raf": "^3.4.1",
     "react": "^16.14.0",
     "react-dom": "^16.14.0",
     "react-test-renderer": "^16.14.0",
-    "semantic-release": "^26.0.1",
+    "semantic-release": "^26.0.2",
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
@@ -117,8 +117,8 @@
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
-    "core-js@3.50.0": true,
     "esbuild@0.28.2": true,
-    "unrs-resolver@1.12.2": true
+    "unrs-resolver@1.12.2": true,
+    "core-js@3.51.0": true
   }
 }
